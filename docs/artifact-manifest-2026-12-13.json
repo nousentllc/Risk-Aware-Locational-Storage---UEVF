@@ -1,0 +1,30 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/Risk-Aware-Locational-Storage---UEVF",
+  "default_branch_commit_before_reconciliation": "c09dfdf5d21b389accf40ed903e2de3a6e0d071d",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "main.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3fb0b92c5c5cdb31541ca73fd85f3e5841b11d8",
+      "size": 66793,
+      "url": "https://api.github.com/repos/nousentllc/Risk-Aware-Locational-Storage---UEVF/git/blobs/b3fb0b92c5c5cdb31541ca73fd85f3e5841b11d8",
+      "ref": "c09dfdf5d21b389accf40ed903e2de3a6e0d071d",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [
+    {
+      "source_path": "main.tex",
+      "status": "not_rebuilt",
+      "reason": "! LaTeX Error: File `bbm.sty' not found.",
+      "exit_code": 12
+    }
+  ],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
